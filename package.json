@@ -1,0 +1,20 @@
+{
+  "name": "crguard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "apk": "cap sync android && node build.cjs",
+    "studio": "cap sync android && cap open android",
+    "test": "node test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/cli": "7.6.11",
+    "@capacitor/core": "7.6.11"
+  }
+}
